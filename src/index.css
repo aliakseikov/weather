@@ -1,0 +1,11 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  @import url('https://fonts.googleapis.com/css?family=Open+Sans');
+
+
+  body {
+    font-family: "Open Sans", serif;
+  }
+}
